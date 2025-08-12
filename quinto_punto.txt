@@ -1,0 +1,15 @@
+✅ 5. Análisis final (teórico)
+Responder lo siguiente:
+
+¿Qué diferencias, ventajas y desventajas encontrás entre usar funciones constructoras con prototype y usar class?
+¿Cuáles son las ventajas de usar getters y setters?
+¿Qué problemas pueden surgir al modificar prototipos nativos como String?
+Teniendo en cuenta un objeto personPrototype que contiene un método greet, ¿qué diferencias encontrás entre asignar ese método directamente al prototype de una función constructora o usar Object.assign?
+
+1. Yo pienso que la diferencia seria entre que la sintaxis de class es mas clara y facil de entender, aunque en el prototype tengas el control de poder modificarlo en cualquier momento genera mas codigo repetitivo.
+
+2. Las ventajas del setter es que se puede controlar como se lee o modifican sin que el resto del codigo lo note y se puede usar para validar datos, en el getter se pueden generar valores sin guardarlos en memoria.
+
+3. Los problemas son que podrias estar usando el metodo y romperse porque no hace lo que deberia, ya que cambiaria todos los strings del programa.
+
+4. Cuando se asigna directamente el metodo al prototype, solo se agrega eso y nada mas en cambio con Object.assign podria sobreescribir metodos si ya tenian el mismo nombre.
